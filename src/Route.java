@@ -1,7 +1,6 @@
 
 public class Route {
 
-	
 	private String path;
 	
 	private String method;
